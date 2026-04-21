@@ -1,0 +1,27 @@
+{
+  "description": "caveman — ultra-compressed output mode",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${DROID_PLUGIN_ROOT}/hooks/caveman-activate.js\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${DROID_PLUGIN_ROOT}/hooks/caveman-mode-tracker.js\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

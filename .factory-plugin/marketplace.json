@@ -1,0 +1,16 @@
+{
+  "name": "caveman",
+  "description": "Ultra-compressed communication mode for Droid. Cuts ~75% of tokens while keeping full technical accuracy.",
+  "owner": {
+    "name": "Julius Brussee",
+    "url": "https://github.com/JuliusBrussee"
+  },
+  "plugins": [
+    {
+      "name": "caveman",
+      "description": "Talk like caveman. Cut ~75% tokens. Keep all technical accuracy.",
+      "source": "./plugins/caveman",
+      "category": "productivity"
+    }
+  ]
+}
